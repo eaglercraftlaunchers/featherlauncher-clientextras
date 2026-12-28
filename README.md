@@ -11,6 +11,7 @@ is close to GitHub Pages' 1 GB limit. Served at https://eaglercraftlaunchers.git
 | `festivecraft-1.8.8-wasm` | Halloween FestiveCraft 1.8.8 | by Hylex Clients, st4rf1re.space |
 | `1.20.6-wasm` | EaglercraftX 1.20.6 WASM-GC offline | sent by Vardhika |
 | `chromium-26.2` | Chromium Client 26.2 offline (Launcher, Standard, Shaders) | chromiumclient.com |
+| `chromium-26.3-wasm`, `chromium-1.16.1-wasm`, `chromium-1.12.2-js`, `chromium-1.8.8-wasm`, `chromium-1.8.8-js` | Chromium's other versions, each one gzipped page (FeatherLauncher's `scripts/prepare-chromium-versions.py`, then `split-big-client-gz.py`) | chromiumclient.com |
 
 GitHub takes files up to 100 MB, so bigger clients have their game assets split into `assets.epw.0`, `assets.epw.1`, ...
 A small script in each `index.html` (marked `/*feather-epw*/`) downloads the parts and joins them before the game starts.
