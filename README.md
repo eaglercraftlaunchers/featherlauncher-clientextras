@@ -17,9 +17,9 @@ A small script in each `index.html` (marked `/*feather-epw*/`) downloads the par
 FeatherLauncher's "Download offline" rebuilds the original single HTML file in the browser.
 Every page also reads `?joinServer=wss://...` (marked `/*feather-join*/`) so FeatherLauncher's Servers page can join a server.
 
-Chromium's two game pages are stored as `<page>.html.0` (the start of the page, with a `<base>` placeholder) and `<page>-0.bin`, `-1.bin`, ...
+Chromium's two game pages are stored as `<page>.html.0` (the start of the page, with a `<base>` placeholder) and `<page>-<build date>-0.bin`, `-1.bin`, ...
 (the rest of the page, with join support added, gzipped and cut into pieces). `<page>.html` itself is a small page (marked `/*feather-parts*/`)
-that downloads the pieces, unpacks and joins them and opens the result.
+that downloads the pieces, unpacks and joins them and opens the result. Update them with FeatherLauncher's `scripts/split-chromium.py`.
 
 Opus is one gzipped page in `opus-0.bin`, `-1.bin`, ... (made by FeatherLauncher's `scripts/split-big-client-gz.py`). Its page sets
 `localStorageNamespace: "_eaglercraftOpus"`, so it has its own profile, which FeatherLauncher keeps on the player's username and skin.
